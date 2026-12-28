@@ -1,9 +1,24 @@
 # Learning Python and Data
 
-I am learning Python step by step for Data Science.
+I am a Data Science student, and in this repo I save my daily practice work.
 
-In this repo I will save small practice programs and short notes from what I learn each day. I am starting with the basics, so the first programs are very simple.
+Most days I work with Python, pandas, SQL, and small datasets. I try to keep the code simple so I can explain every step myself.
 
 ## Progress
 
 - Day 1: Variables, lists, and finding the average of marks
+- Day 2: Cleaning a small clinic visits file with pandas (duplicates, missing ages, groupby)
+
+## How to run
+
+Install the packages first:
+
+```
+pip install -r requirements.txt
+```
+
+Then run any day's file, for example:
+
+```
+python day-02/clean_clinic_data.py
+```

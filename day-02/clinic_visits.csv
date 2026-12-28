@@ -1,0 +1,12 @@
+patient_id,age,department,waiting_minutes
+1,24,General,15
+2,31,General,20
+3,,Dental,10
+4,45,Eye,25
+5,29,Dental,12
+6,52,General,30
+7,38,Eye,18
+5,29,Dental,12
+8,,General,22
+9,41,Dental,14
+10,36,Eye,16
