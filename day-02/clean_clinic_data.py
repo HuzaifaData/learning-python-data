@@ -6,26 +6,28 @@ from pathlib import Path
 
 import pandas as pd
 
-file_path = Path(__file__).parent / "clinic_visits.csv"
-df = pd.read_csv(file_path)
+data_file = Path(__file__).parent / "clinic_visits.csv"
+visits_data = pd.read_csv(data_file)
 
-print("Rows before cleaning:", len(df))
+print("Rows before cleaning:", len(visits_data))
 print("Missing values:")
-print(df.isna().sum())
+print(visits_data.isna().sum())
 
 # Remove the duplicate row
-df = df.drop_duplicates()
+visits_data = visits_data.drop_duplicates()
 
 # Fill missing ages with the median age
-median_age = df["age"].median()
-df["age"] = df["age"].fillna(median_age)
+median_age = visits_data["age"].median()
+visits_data["age"] = visits_data["age"].fillna(median_age)
 
-print("\nRows after cleaning:", len(df))
+print("\nRows after cleaning:", len(visits_data))
 print("Median age used for missing values:", median_age)
 
 # Average waiting time in each department
-summary = df.groupby("department")["waiting_minutes"].agg(["count", "mean"])
-summary = summary.rename(columns={"count": "visits", "mean": "avg_waiting_minutes"})
+department_summary = visits_data.groupby("department")["waiting_minutes"].agg(["count", "mean"])
+department_summary = department_summary.rename(
+    columns={"count": "visits", "mean": "average_waiting_minutes"}
+)
 
 print("\nVisits and average waiting time by department:")
-print(summary.round(1))
+print(department_summary.round(1))
