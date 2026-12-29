@@ -8,6 +8,7 @@ Most days I work with Python, pandas, SQL, and small datasets. I try to keep the
 
 - Day 1: Variables, lists, and finding the average of marks
 - Day 2: Cleaning a small clinic visits file with pandas (duplicates, missing ages, groupby)
+- Day 3: Filtering patients and a bar chart of waiting time by department
 
 ## How to run
 
