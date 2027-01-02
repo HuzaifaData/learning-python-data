@@ -11,6 +11,7 @@ Most days I work with Python, pandas, SQL, and small datasets. I try to keep the
 - Day 3: Filtering patients and a bar chart of waiting time by department
 - Day 4: Sorting by waiting time and making age groups (ML plan week 1)
 - Day 5: Merging clinic visits with department data using pandas
+- Day 6: Basic statistics and correlation between age and waiting time
 
 ## How to run
 
